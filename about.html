@@ -1,0 +1,1769 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="description" content="Discover Krahtoz Africa Limited, our vision, technology solutions, innovation and commitment to transforming African markets.">
+
+    <meta name="theme-color" content="#080808">
+
+    <title>About Us | Krahtoz Africa Limited</title>
+
+    <!-- GOOGLE FONTS -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@400;500;600;700&family=Inter:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@1,500;1,600;1,700&display=swap" rel="stylesheet">
+
+    <!-- EXISTING STYLESHEET -->
+    <link rel="stylesheet" href="style.css">
+
+    <script src="https://unpkg.com/lucide@latest"></script>
+
+    <style>
+
+    /* =====================================
+       ABOUT PAGE FOUNDATION
+    ===================================== */
+
+    :root {
+        --about-orange: #ff6b25;
+        --about-black: #080808;
+        --about-white: #f5f5f5;
+        --about-grey: #999999;
+        --about-border: rgba(255,255,255,.10);
+    }
+
+    html {
+        scroll-behavior: smooth;
+    }
+
+    .about-page {
+        background: var(--about-black);
+        color: var(--about-white);
+        min-height: 100vh;
+        height: auto;
+        overflow-x: hidden;
+        overflow-y: visible;
+        font-family: 'Inter', sans-serif;
+    }
+
+/* Keep vertical scrolling enabled on the About page only */
+html:has(body.about-page) {
+        min-height: 100%;
+        height: auto;
+        overflow-x: hidden;
+        overflow-y: auto;
+        scroll-behavior: smooth;
+}
+
+body.about-page {
+        min-height: 100vh;
+        height: auto;
+        overflow-x: hidden;
+        overflow-y: visible;
+}
+
+    .about-page section {
+        position: relative;
+    }
+
+    .about-container {
+        width: min(1180px, 90%);
+        margin: auto;
+    }
+
+    .about-label {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: var(--about-orange);
+        font-size: 11px;
+        font-weight: 700;
+        letter-spacing: 2px;
+        text-transform: uppercase;
+    }
+
+    .about-label::before {
+        content: "";
+        width: 22px;
+        height: 1px;
+        background: var(--about-orange);
+    }
+
+    .about-heading {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: clamp(35px, 5vw, 65px);
+        line-height: 1.08;
+        letter-spacing: -2.5px;
+        margin: 22px 0;
+    }
+
+    .about-heading em {
+        color: var(--about-orange);
+        font-family: 'Playfair Display', serif;
+        font-weight: 500;
+    }
+
+    .about-description {
+        color: #a7a7a7;
+        font-size: 15px;
+        line-height: 1.9;
+    }
+
+    .about-orange {
+        color: var(--about-orange);
+    }
+
+
+    /* =====================================
+       HERO
+    ===================================== */
+
+    .about-hero {
+        min-height: 650px;
+        display: flex;
+        align-items: center;
+        padding: 145px 0 100px;
+        background:
+            radial-gradient(circle at 78% 45%, rgba(255,107,37,.12), transparent 28%),
+            linear-gradient(135deg, #080808, #101010);
+    }
+
+    .about-hero-grid {
+        position: absolute;
+        inset: 0;
+        opacity: .12;
+        background-image:
+            linear-gradient(rgba(255,255,255,.08) 1px, transparent 1px),
+            linear-gradient(90deg, rgba(255,255,255,.08) 1px, transparent 1px);
+        background-size: 55px 55px;
+        mask-image: linear-gradient(to bottom, black, transparent);
+    }
+
+    .about-hero-content {
+        position: relative;
+        z-index: 2;
+        max-width: 800px;
+    }
+
+    .about-hero h1 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: clamp(48px, 8vw, 100px);
+        letter-spacing: -5px;
+        line-height: .98;
+        margin: 30px 0;
+    }
+
+    .about-hero h1 span {
+        display: block;
+        color: transparent;
+        -webkit-text-stroke: 1px rgba(255,255,255,.65);
+    }
+
+    .about-hero h1 em {
+        color: var(--about-orange);
+        font-family: 'Playfair Display', serif;
+        font-weight: 500;
+    }
+
+    .about-hero-content p {
+        max-width: 570px;
+        color: #aaa;
+        line-height: 1.9;
+        font-size: 15px;
+    }
+
+    .about-hero-actions {
+        display: flex;
+        flex-wrap: wrap;
+        gap: 25px;
+        margin-top: 35px;
+    }
+
+    .about-primary-btn {
+        display: inline-flex;
+        align-items: center;
+        gap: 13px;
+        padding: 16px 23px;
+        background: var(--about-orange);
+        color: white;
+        text-decoration: none;
+        font-size: 12px;
+        font-weight: 700;
+        transition: .3s;
+    }
+
+    .about-primary-btn:hover {
+        background: white;
+        color: black;
+        transform: translateY(-4px);
+    }
+
+    .about-text-link {
+        display: inline-flex;
+        align-items: center;
+        gap: 10px;
+        color: white;
+        text-decoration: none;
+        font-size: 12px;
+    }
+
+    .about-text-link:hover {
+        color: var(--about-orange);
+    }
+
+
+    /* =====================================
+       ROTATING TECHNOLOGY ORBIT
+    ===================================== */
+
+    .about-orbit-stage {
+        position: absolute;
+        right: 5%;
+        top: 50%;
+        transform: translateY(-50%);
+        width: 360px;
+        height: 360px;
+        display: grid;
+        place-items: center;
+        pointer-events: none;
+    }
+
+    .about-orbit-ring {
+        position: absolute;
+        width: 100%;
+        height: 100%;
+        border: 1px solid rgba(255,107,37,.25);
+        border-radius: 50%;
+        animation: aboutRotate 24s linear infinite;
+    }
+
+    .about-orbit-ring::before,
+    .about-orbit-ring::after {
+        content: "";
+        position: absolute;
+        border: 1px solid rgba(255,255,255,.12);
+        border-radius: 50%;
+    }
+
+    .about-orbit-ring::before {
+        inset: 35px;
+    }
+
+    .about-orbit-ring::after {
+        inset: 75px;
+    }
+
+    .about-orbit-ring.second {
+        width: 75%;
+        height: 115%;
+        transform: rotateX(65deg);
+        border-color: rgba(255,255,255,.16);
+        animation-duration: 18s;
+        animation-direction: reverse;
+    }
+
+   .about-orbit-core {
+    width: 150px;
+    height: 150px;
+    display: grid;
+    place-items: center;
+    border-radius: 50%;
+    background: rgba(255, 107, 37, 0.08);
+    box-shadow: 0 0 70px rgba(255, 107, 37, 0.3);
+    animation: aboutPulse 3s ease-in-out infinite;
+    overflow: hidden;
+}
+
+.about-orbit-core img {
+    width: 90%;
+    height: 90%;
+    object-fit: contain;
+    display: block;
+    filter: drop-shadow(0 0 12px rgba(255, 107, 37, 0.5));
+}
+
+    .about-orbit-core span {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 43px;
+        font-weight: 700;
+    }
+
+    .about-orbit-dot {
+        position: absolute;
+        width: 11px;
+        height: 11px;
+        border-radius: 50%;
+        background: var(--about-orange);
+        box-shadow: 0 0 20px var(--about-orange);
+        top: 18%;
+        left: 12%;
+    }
+
+    .about-orbit-dot.dot-two {
+        top: 75%;
+        left: 85%;
+        background: white;
+    }
+
+    .about-orbit-dot.dot-three {
+        top: 48%;
+        left: 0;
+    }
+
+    @keyframes aboutRotate {
+        to { transform: rotate(360deg); }
+    }
+
+    @keyframes aboutPulse {
+        0%, 100% { transform: scale(1); }
+        50% { transform: scale(1.09); }
+    }
+
+
+    /* =====================================
+       INTRODUCTION
+    ===================================== */
+
+    .about-intro {
+        padding: 110px 0;
+        border-bottom: 1px solid var(--about-border);
+    }
+
+    .about-intro-grid {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 90px;
+        align-items: center;
+    }
+
+    .about-intro-text h2 {
+        max-width: 520px;
+    }
+
+    .about-intro-text p {
+        margin-bottom: 20px;
+    }
+
+    .about-intro-visual {
+        min-height: 350px;
+        position: relative;
+        display: flex;
+        align-items: center;
+        justify-content: center;
+        background:
+            radial-gradient(circle, rgba(255,107,37,.14), transparent 65%),
+            #101010;
+        border: 1px solid var(--about-border);
+        overflow: hidden;
+    }
+
+    .about-intro-visual::before {
+        content: "";
+        position: absolute;
+        width: 230px;
+        height: 230px;
+        border: 1px solid rgba(255,107,37,.4);
+        border-radius: 50%;
+        animation: aboutRotate 15s linear infinite;
+    }
+
+    .about-intro-visual::after {
+        content: "";
+        position: absolute;
+        width: 180px;
+        height: 180px;
+        border: 1px dashed rgba(255,255,255,.25);
+        border-radius: 50%;
+        animation: aboutRotate 20s linear infinite reverse;
+    }
+
+    .about-intro-symbol {
+        font-size: 110px;
+        font-weight: 800;
+        color: var(--about-orange);
+        font-family: 'Space Grotesk', sans-serif;
+        z-index: 2;
+        text-shadow: 0 0 55px rgba(255,107,37,.25);
+    }
+
+    .visual-coordinate {
+        position: absolute;
+        bottom: 20px;
+        left: 20px;
+        color: #777;
+        font-size: 9px;
+        letter-spacing: 2px;
+    }
+
+
+    /* =====================================
+       VISION / MISSION
+    ===================================== */
+
+    .about-purpose {
+        padding: 100px 0;
+        background: #0c0c0c;
+    }
+
+    .purpose-header {
+        max-width: 650px;
+        margin-bottom: 50px;
+    }
+
+    .purpose-grid {
+        display: grid;
+        grid-template-columns: repeat(2, 1fr);
+        gap: 20px;
+    }
+
+    .purpose-card {
+        padding: 40px;
+        min-height: 260px;
+        background: #121212;
+        border: 1px solid var(--about-border);
+        position: relative;
+        overflow: hidden;
+        transition: .4s;
+    }
+
+    .purpose-card:hover {
+        border-color: rgba(255,107,37,.5);
+        transform: translateY(-7px);
+    }
+
+    .purpose-card::after {
+        content: "";
+        position: absolute;
+        width: 150px;
+        height: 150px;
+        right: -60px;
+        bottom: -60px;
+        border: 1px solid rgba(255,107,37,.15);
+        border-radius: 50%;
+        transition: .5s;
+    }
+
+    .purpose-card:hover::after {
+        transform: scale(1.7);
+    }
+
+    .purpose-card i {
+        color: var(--about-orange);
+        width: 30px;
+        height: 30px;
+    }
+
+    .purpose-card h3 {
+        font-size: 23px;
+        margin: 25px 0 12px;
+        font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .purpose-card p {
+        color: #999;
+        font-size: 13px;
+        line-height: 1.9;
+        max-width: 450px;
+    }
+
+
+    /* =====================================
+       CAPABILITY VISUAL
+    ===================================== */
+
+    .about-capabilities {
+        padding: 110px 0;
+    }
+
+    .capability-layout {
+        display: grid;
+        grid-template-columns: 1fr 1fr;
+        gap: 70px;
+        align-items: center;
+    }
+
+    .capability-list {
+        margin-top: 35px;
+    }
+
+    .capability-item {
+        padding: 17px 0;
+        border-bottom: 1px solid var(--about-border);
+        display: flex;
+        justify-content: space-between;
+        gap: 15px;
+        font-size: 13px;
+    }
+
+    .capability-item span:first-child {
+        color: #ddd;
+    }
+
+    .capability-item span:last-child {
+        color: var(--about-orange);
+        font-size: 10px;
+        letter-spacing: 1px;
+    }
+
+    .capability-chart {
+        min-height: 360px;
+        background: #101010;
+        border: 1px solid var(--about-border);
+        padding: 30px;
+        position: relative;
+        overflow: hidden;
+    }
+
+    .chart-title {
+        font-size: 11px;
+        letter-spacing: 1.5px;
+        color: #aaa;
+        margin-bottom: 30px;
+    }
+
+    .chart-bars {
+        height: 220px;
+        display: flex;
+        align-items: end;
+        justify-content: space-around;
+        gap: 12px;
+        border-bottom: 1px solid #444;
+        position: relative;
+    }
+
+    .chart-bar {
+        width: 13%;
+        height: var(--bar-height);
+        background: linear-gradient(to top, #9f310b, var(--about-orange));
+        position: relative;
+        transform-origin: bottom;
+        animation: barRise 1.6s cubic-bezier(.2,.7,.2,1) both;
+        box-shadow: 0 0 25px rgba(255,107,37,.12);
+    }
+
+    .chart-bar::after {
+        content: "";
+        position: absolute;
+        top: -6px;
+        left: 0;
+        width: 100%;
+        height: 6px;
+        background: #ffad84;
+    }
+
+    .chart-labels {
+        display: flex;
+        justify-content: space-around;
+        gap: 8px;
+        margin-top: 15px;
+        color: #888;
+        font-size: 9px;
+        text-align: center;
+    }
+
+    @keyframes barRise {
+        from { transform: scaleY(0); opacity: .2; }
+        to { transform: scaleY(1); opacity: 1; }
+    }
+
+    .chart-note {
+        color: #777;
+        font-size: 10px;
+        margin-top: 25px;
+        line-height: 1.6;
+    }
+
+
+    /* =====================================
+       HOW WE WORK
+    ===================================== */
+
+    .about-process {
+        padding: 100px 0;
+        background: #101010;
+    }
+
+    .process-heading {
+        max-width: 650px;
+        margin-bottom: 50px;
+    }
+
+    .process-grid {
+        display: grid;
+        grid-template-columns: repeat(4, 1fr);
+        gap: 15px;
+    }
+
+    .process-card {
+        padding: 28px 20px;
+        border-top: 2px solid #292929;
+        transition: .3s;
+    }
+
+    .process-card:hover {
+        border-color: var(--about-orange);
+        background: rgba(255,107,37,.04);
+    }
+
+    .process-number {
+        font-size: 38px;
+        color: var(--about-orange);
+        font-family: 'Space Grotesk', sans-serif;
+        opacity: .7;
+    }
+
+    .process-card h3 {
+        font-size: 16px;
+        margin: 22px 0 10px;
+    }
+
+    .process-card p {
+        font-size: 12px;
+        line-height: 1.8;
+        color: #999;
+    }
+
+
+    /* =====================================
+       STRATEGIC PARTNERSHIP / FUNDING
+    ===================================== */
+
+    .about-investment {
+        padding: 105px 0;
+        background:
+            radial-gradient(circle at 85% 50%, rgba(255,107,37,.13), transparent 30%),
+            #0b0b0b;
+        border-top: 1px solid var(--about-border);
+        border-bottom: 1px solid var(--about-border);
+    }
+
+    .investment-layout {
+        display: grid;
+        grid-template-columns: 1.2fr .8fr;
+        gap: 65px;
+        align-items: center;
+    }
+
+    .investment-content h2 {
+        font-size: clamp(35px, 5vw, 58px);
+        line-height: 1.12;
+        letter-spacing: -2px;
+        margin: 22px 0;
+        font-family: 'Space Grotesk', sans-serif;
+    }
+
+    .investment-content h2 em {
+        color: var(--about-orange);
+        font-family: 'Playfair Display', serif;
+    }
+
+    .investment-content p {
+        max-width: 600px;
+        font-size: 14px;
+        color: #aaa;
+        line-height: 1.9;
+    }
+
+    .investment-content .about-primary-btn {
+        margin-top: 25px;
+    }
+
+    .investment-card {
+        padding: 35px;
+        background: rgba(255,255,255,.035);
+        border: 1px solid rgba(255,107,37,.3);
+        position: relative;
+        overflow: hidden;
+    }
+
+    .investment-card::before {
+        content: "";
+        position: absolute;
+        top: -80px;
+        right: -80px;
+        width: 170px;
+        height: 170px;
+        border-radius: 50%;
+        border: 1px solid rgba(255,107,37,.3);
+        animation: aboutPulse 4s ease-in-out infinite;
+    }
+
+    .investment-card small {
+        color: var(--about-orange);
+        font-size: 10px;
+        letter-spacing: 2px;
+        font-weight: 700;
+    }
+
+    .investment-card h3 {
+        font-family: 'Space Grotesk', sans-serif;
+        font-size: 26px;
+        margin: 25px 0 15px;
+    }
+
+    .investment-card p {
+        color: #999;
+        font-size: 13px;
+        line-height: 1.8;
+    }
+
+    .investment-options {
+        list-style: none;
+        padding: 15px 0 0;
+    }
+
+    .investment-options li {
+        padding: 12px 0;
+        border-bottom: 1px solid var(--about-border);
+        font-size: 12px;
+        color: #ddd;
+        display: flex;
+        align-items: center;
+        gap: 10px;
+    }
+
+    .investment-options i {
+        color: var(--about-orange);
+        width: 15px;
+    }
+
+
+    /* =====================================
+       FINAL CTA
+    ===================================== */
+
+    .about-final {
+        padding: 110px 0;
+        text-align: center;
+        background: #080808;
+    }
+
+    .about-final h2 {
+        max-width: 750px;
+        margin: 20px auto;
+        font-size: clamp(38px, 6vw, 70px);
+        font-family: 'Space Grotesk', sans-serif;
+        letter-spacing: -3px;
+        line-height: 1.08;
+    }
+
+    .about-final h2 em {
+        color: var(--about-orange);
+        font-family: 'Playfair Display', serif;
+    }
+
+    .about-final p {
+        color: #999;
+        max-width: 550px;
+        margin: auto;
+        font-size: 14px;
+        line-height: 1.9;
+    }
+
+    .about-final .about-primary-btn {
+        margin-top: 30px;
+    }
+
+
+    /* =====================================
+       REVEAL ANIMATIONS
+    ===================================== */
+
+    .about-reveal {
+        opacity: 0;
+        transform: translateY(35px);
+        transition: opacity .8s ease, transform .8s ease;
+    }
+
+    .about-reveal.show {
+        opacity: 1;
+        transform: translateY(0);
+    }
+
+
+    /* =====================================
+       RESPONSIVE DESIGN
+    ===================================== */
+
+    @media(max-width: 1000px) {
+
+        .about-orbit-stage {
+            right: -80px;
+            opacity: .35;
+        }
+
+        .about-hero-content {
+            max-width: 650px;
+        }
+
+        .about-intro-grid,
+        .capability-layout,
+        .investment-layout {
+            gap: 40px;
+        }
+
+        .process-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+    }
+
+    @media(max-width: 760px) {
+
+        .about-hero {
+            min-height: 650px;
+            padding: 130px 0 90px;
+        }
+
+        .about-hero h1 {
+            font-size: clamp(48px, 12vw, 75px);
+            letter-spacing: -3px;
+        }
+
+        .about-orbit-stage {
+            width: 220px;
+            height: 220px;
+            right: -65px;
+            top: 72%;
+            opacity: .18;
+        }
+
+        .about-intro,
+        .about-purpose,
+        .about-capabilities,
+        .about-process,
+        .about-investment,
+        .about-final {
+            padding: 75px 0;
+        }
+
+        .about-intro-grid,
+        .purpose-grid,
+        .capability-layout,
+        .investment-layout {
+            grid-template-columns: 1fr;
+            gap: 35px;
+        }
+
+        .about-intro-visual {
+            min-height: 280px;
+        }
+
+        .about-heading {
+            font-size: 42px;
+        }
+
+        .purpose-card {
+            min-height: auto;
+            padding: 30px;
+        }
+
+        .capability-chart {
+            padding: 20px;
+            min-height: 320px;
+        }
+
+        .chart-bars {
+            height: 190px;
+        }
+
+        .process-grid {
+            grid-template-columns: repeat(2, 1fr);
+        }
+
+        .process-card {
+            padding: 20px 12px;
+        }
+
+        .investment-card {
+            padding: 28px;
+        }
+
+        .about-final h2 {
+            letter-spacing: -2px;
+        }
+
+    }
+
+    @media(max-width: 420px) {
+
+        .about-container {
+            width: 88%;
+        }
+
+        .process-grid {
+            grid-template-columns: 1fr 1fr;
+        }
+
+        .about-hero-actions {
+            gap: 20px;
+        }
+
+        .chart-labels {
+            font-size: 8px;
+        }
+
+    }
+
+    @media(prefers-reduced-motion: reduce) {
+        *,
+        *::before,
+        *::after {
+            animation-duration: .01ms !important;
+            animation-iteration-count: 1 !important;
+            scroll-behavior: auto !important;
+            transition-duration: .01ms !important;
+        }
+    }
+
+    </style>
+</head>
+
+<body class="about-page">
+
+    <!-- EXISTING PAGE LOADER -->
+    <div class="page-loader" id="pageLoader">
+        <div class="loader-logo">K<span>.</span></div>
+        <div class="loader-line"></div>
+        <p>BUILDING WHAT'S NEXT</p>
+    </div>
+
+    <div class="noise-overlay"></div>
+    <div class="ambient ambient-one"></div>
+    <div class="ambient ambient-two"></div>
+
+
+    <!-- HEADER -->
+    <header class="main-header" id="mainHeader">
+
+        <a href="index.html" class="brand">
+            <div class="brand-symbol">
+                <img src="images/logo.png" alt="Krahtoz Africa Limited">
+            </div>
+
+            <div class="brand-text">
+                <strong>KRAHTOZ</strong>
+                <span>AFRICA LIMITED</span>
+            </div>
+        </a>
+
+        <nav class="desktop-nav" id="desktopNav">
+            <a href="index.html" class="nav-link">Home</a>
+            <a href="about.html" class="nav-link active">About</a>
+            <a href="index.html#services" class="nav-link">What We Do</a>
+            <a href="index.html#projects" class="nav-link">Projects</a>
+            <a href="index.html#locations" class="nav-link">Locations</a>
+            <a href="index.html#contact" class="nav-link">Contact</a>
+        </nav>
+
+        <a href="index.html#contact" class="header-cta">
+            Let's Connect
+            <i data-lucide="arrow-up-right"></i>
+        </a>
+
+        <button class="menu-toggle" id="menuToggle"
+            aria-label="Open navigation" aria-expanded="false">
+            <span></span>
+            <span></span>
+        </button>
+
+    </header>
+
+
+    <!-- MOBILE NAVIGATION -->
+    <div class="mobile-menu" id="mobileMenu">
+        <div class="mobile-menu-inner">
+            <a href="index.html">01 / Home</a>
+            <a href="about.html">02 / About</a>
+            <a href="index.html#services">03 / What We Do</a>
+            <a href="index.html#projects">04 / Projects</a>
+            <a href="index.html#locations">05 / Locations</a>
+            <a href="index.html#contact">06 / Contact</a>
+
+            <p>Technology. Markets. Transformation.</p>
+        </div>
+    </div>
+
+
+    <main>
+
+        <!-- =================================
+             HERO SECTION
+        ================================== -->
+
+        <section class="about-hero">
+
+            <div class="about-hero-grid"></div>
+
+            <div class="about-container">
+
+                <div class="about-hero-content about-reveal">
+
+                    <span class="about-label">
+                        BEHIND THE VISION
+                    </span>
+
+                    <h1>
+                        Who we are.
+                        <span>What we build.</span>
+                        <em>Why it matters.</em>
+                    </h1>
+
+                    <p>
+                        We are KRAHTOZ AFRICA LIMITED — a technology-driven
+                        company focused on creating innovative solutions,
+                        unlocking market opportunities and contributing
+                        to Africa's digital transformation.
+                    </p>
+
+                    <div class="about-hero-actions">
+
+                        <a href="#our-story" class="about-primary-btn">
+                            Discover Our Story
+                            <i data-lucide="arrow-down-right"></i>
+                        </a>
+
+                        <a href="#our-vision" class="about-text-link">
+                            Our Vision
+                            <i data-lucide="arrow-up-right"></i>
+                        </a>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+
+            <!-- ROTATING ORBIT -->
+
+            <div class="about-orbit-stage">
+
+                <div class="about-orbit-ring">
+                    <div class="about-orbit-dot"></div>
+                    <div class="about-orbit-dot dot-two"></div>
+                    <div class="about-orbit-dot dot-three"></div>
+                </div>
+
+                <div class="about-orbit-ring second"></div>
+
+              <div class="about-orbit-core">
+    <img src="images/africamap.png" alt="Map of Africa">
+</div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             OUR STORY
+        ================================== -->
+
+        <section class="about-intro" id="our-story">
+
+            <div class="about-container">
+
+                <div class="about-intro-grid">
+
+                    <div class="about-intro-text about-reveal">
+
+                        <span class="about-label">
+                            01 / OUR STORY
+                        </span>
+
+                        <h2 class="about-heading">
+                            Innovation begins with
+                            <em>a better question.</em>
+                        </h2>
+
+                        <p class="about-description">
+                            KRAHTOZ AFRICA LIMITED was established
+                            around a simple but important belief:
+                            technology should create practical value
+                            and open new possibilities.
+                        </p>
+
+                        <p class="about-description">
+                            Across Africa, businesses, institutions
+                            and communities face challenges that
+                            require smarter systems, improved access
+                            and new ways of connecting opportunities.
+                        </p>
+
+                        <p class="about-description">
+                            We are positioning KRAHTOZ to contribute
+                            to this transformation by combining
+                            technology, innovation, business thinking
+                            and market intelligence.
+                        </p>
+
+                    </div>
+
+
+                    <div class="about-intro-visual about-reveal">
+
+                        <div class="about-intro-symbol">K.</div>
+
+                        <span class="visual-coordinate">
+                            KRAHTOZ / AFRICA / FUTURE IN PROGRESS
+                        </span>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             VISION AND MISSION
+        ================================== -->
+
+        <section class="about-purpose" id="our-vision">
+
+            <div class="about-container">
+
+                <div class="purpose-header about-reveal">
+
+                    <span class="about-label">
+                        02 / OUR DIRECTION
+                    </span>
+
+                    <h2 class="about-heading">
+                        Driven by purpose.
+                        <em>Built for impact.</em>
+                    </h2>
+
+                    <p class="about-description">
+                        Our direction is shaped by the future we want
+                        to contribute to and the practical value we
+                        want our work to deliver.
+                    </p>
+
+                </div>
+
+
+                <div class="purpose-grid">
+
+                    <article class="purpose-card about-reveal">
+
+                        <i data-lucide="eye"></i>
+
+                        <h3>Our Vision</h3>
+
+                        <p>
+                            To become a leading African technology
+                            and innovation company, creating solutions
+                            that strengthen businesses, connect markets
+                            and contribute to a more digitally
+                            empowered continent.
+                        </p>
+
+                    </article>
+
+
+                    <article class="purpose-card about-reveal">
+
+                        <i data-lucide="target"></i>
+
+                        <h3>Our Mission</h3>
+
+                        <p>
+                            To develop and support technology-powered
+                            solutions that address practical challenges,
+                            improve business processes, unlock
+                            opportunities and create sustainable value.
+                        </p>
+
+                    </article>
+
+
+                    <article class="purpose-card about-reveal">
+
+                        <i data-lucide="lightbulb"></i>
+
+                        <h3>Innovation</h3>
+
+                        <p>
+                            We approach challenges with curiosity,
+                            creativity and a commitment to finding
+                            better ways to solve real problems.
+                        </p>
+
+                    </article>
+
+
+                    <article class="purpose-card about-reveal">
+
+                        <i data-lucide="globe-2"></i>
+
+                        <h3>African Relevance</h3>
+
+                        <p>
+                            We believe the continent's unique
+                            challenges and opportunities should
+                            inspire solutions that are practical,
+                            scalable and locally relevant.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             OUR CAPABILITIES
+        ================================== -->
+
+        <section class="about-capabilities">
+
+            <div class="about-container">
+
+                <div class="capability-layout">
+
+                    <div class="about-reveal">
+
+                        <span class="about-label">
+                            03 / OUR CAPABILITIES
+                        </span>
+
+                        <h2 class="about-heading">
+                            Different disciplines.
+                            <em>One direction.</em>
+                        </h2>
+
+                        <p class="about-description">
+                            We bring together complementary areas
+                            of knowledge to explore, develop and
+                            deliver solutions that respond to
+                            changing business and market needs.
+                        </p>
+
+
+                        <div class="capability-list">
+
+                            <div class="capability-item">
+                                <span>Digital Transformation</span>
+                                <span>01</span>
+                            </div>
+
+                            <div class="capability-item">
+                                <span>Technology & Innovation</span>
+                                <span>02</span>
+                            </div>
+
+                            <div class="capability-item">
+                                <span>Market Development</span>
+                                <span>03</span>
+                            </div>
+
+                            <div class="capability-item">
+                                <span>Intelligent Business Systems</span>
+                                <span>04</span>
+                            </div>
+
+                            <div class="capability-item">
+                                <span>Strategic Partnerships</span>
+                                <span>05</span>
+                            </div>
+
+                        </div>
+
+                    </div>
+
+
+                    <!-- ANIMATED CAPABILITY VISUAL -->
+
+                    <div class="capability-chart about-reveal">
+
+                        <div class="chart-title">
+                            OUR INNOVATION FRAMEWORK
+                        </div>
+
+                        <div class="chart-bars">
+
+                            <div class="chart-bar"
+                                style="--bar-height: 65%; animation-delay:.1s">
+                            </div>
+
+                            <div class="chart-bar"
+                                style="--bar-height: 85%; animation-delay:.25s">
+                            </div>
+
+                            <div class="chart-bar"
+                                style="--bar-height: 55%; animation-delay:.4s">
+                            </div>
+
+                            <div class="chart-bar"
+                                style="--bar-height: 95%; animation-delay:.55s">
+                            </div>
+
+                            <div class="chart-bar"
+                                style="--bar-height: 72%; animation-delay:.7s">
+                            </div>
+
+                        </div>
+
+                        <div class="chart-labels">
+                            <span>TECH</span>
+                            <span>INNOVATION</span>
+                            <span>MARKETS</span>
+                            <span>SYSTEMS</span>
+                            <span>GROWTH</span>
+                        </div>
+
+                        <p class="chart-note">
+                            A visual representation of our core
+                            innovation areas. Bars are illustrative
+                            and do not represent measured company
+                            performance or financial results.
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             HOW WE WORK
+        ================================== -->
+
+        <section class="about-process">
+
+            <div class="about-container">
+
+                <div class="process-heading about-reveal">
+
+                    <span class="about-label">
+                        04 / OUR APPROACH
+                    </span>
+
+                    <h2 class="about-heading">
+                        From identifying gaps
+                        to creating
+                        <em>possibilities.</em>
+                    </h2>
+
+                    <p class="about-description">
+                        Our approach is centred on understanding
+                        challenges before building solutions.
+                    </p>
+
+                </div>
+
+
+                <div class="process-grid">
+
+                    <article class="process-card about-reveal">
+
+                        <div class="process-number">01</div>
+
+                        <h3>Understand</h3>
+
+                        <p>
+                            Identify real challenges, market gaps
+                            and opportunities for improvement.
+                        </p>
+
+                    </article>
+
+
+                    <article class="process-card about-reveal">
+
+                        <div class="process-number">02</div>
+
+                        <h3>Innovate</h3>
+
+                        <p>
+                            Explore ideas, technologies and
+                            approaches that address the challenge.
+                        </p>
+
+                    </article>
+
+
+                    <article class="process-card about-reveal">
+
+                        <div class="process-number">03</div>
+
+                        <h3>Develop</h3>
+
+                        <p>
+                            Turn promising ideas into practical
+                            systems, products and solutions.
+                        </p>
+
+                    </article>
+
+
+                    <article class="process-card about-reveal">
+
+                        <div class="process-number">04</div>
+
+                        <h3>Scale</h3>
+
+                        <p>
+                            Build partnerships and pathways that
+                            support adoption, growth and wider impact.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             STRATEGIC INVESTMENT
+        ================================== -->
+
+        <section class="about-investment" id="partnerships">
+
+            <div class="about-container">
+
+                <div class="investment-layout">
+
+                    <div class="investment-content about-reveal">
+
+                        <span class="about-label">
+                            05 / GROWING TOGETHER
+                        </span>
+
+                        <h2>
+                            Building the future
+                            requires the
+                            <em>right partners.</em>
+                        </h2>
+
+                        <p>
+                            We recognise that transforming ideas
+                            into scalable solutions requires more
+                            than vision. It requires the right
+                            expertise, strategic relationships,
+                            technology infrastructure and capital.
+                        </p>
+
+                        <p>
+                            KRAHTOZ AFRICA LIMITED is open to
+                            engaging with investors, funding
+                            institutions, development partners
+                            and organisations interested in
+                            supporting innovative technology
+                            ventures and market-driven solutions
+                            across Africa.
+                        </p>
+
+                        <p>
+                            We welcome meaningful conversations
+                            around investment, strategic funding,
+                            joint ventures and long-term
+                            collaborations that can accelerate
+                            our growth and expand our impact.
+                        </p>
+
+                        <a href="mailto:info@krahtozafrica.com?subject=Krahtoz%20Investment%20and%20Strategic%20Partnership"
+                            class="about-primary-btn">
+
+                            Explore Partnership Opportunities
+
+                            <i data-lucide="arrow-up-right"></i>
+
+                        </a>
+
+                    </div>
+
+
+                    <div class="investment-card about-reveal">
+
+                        <small>THE NEXT FRONTIER</small>
+
+                        <h3>
+                            Let's build something
+                            that moves Africa forward.
+                        </h3>
+
+                        <p>
+                            We are interested in connecting
+                            with partners who see the potential
+                            of technology to transform markets.
+                        </p>
+
+                        <ul class="investment-options">
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                Strategic investment
+                            </li>
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                Technology partnerships
+                            </li>
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                Development funding
+                            </li>
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                Joint ventures
+                            </li>
+
+                            <li>
+                                <i data-lucide="check-circle"></i>
+                                Institutional collaboration
+                            </li>
+
+                        </ul>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================
+             FINAL CALL TO ACTION
+        ================================== -->
+
+        <section class="about-final">
+
+            <div class="about-container about-reveal">
+
+                <span class="about-label">
+                    THE KRAHTOZ VISION
+                </span>
+
+                <h2>
+                    Africa's possibilities
+                    are bigger than
+                    <em>its challenges.</em>
+                </h2>
+
+                <p>
+                    We are working towards a future where
+                    technology, innovation and collaboration
+                    create opportunities that matter.
+                    Join us in building that future.
+                </p>
+
+                <a href="index.html#contact" class="about-primary-btn">
+
+                    Let's Connect
+
+                    <i data-lucide="arrow-up-right"></i>
+
+                </a>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =================================
+         FOOTER
+    ================================== -->
+
+    <footer class="main-footer">
+
+        <div class="footer-top">
+
+            <div class="footer-brand">
+
+                <a href="index.html" class="brand">
+
+                    <div class="brand-symbol">
+                        <img src="images/logo.png" alt="Krahtoz Logo">
+                    </div>
+
+                    <div class="brand-text">
+                        <strong>KRAHTOZ</strong>
+                        <span>AFRICA LIMITED</span>
+                    </div>
+
+                </a>
+
+                <p>
+                    Building technology-powered market solutions
+                    and driving digital transformation across Africa.
+                </p>
+
+            </div>
+
+
+            <div class="footer-links">
+
+                <div class="footer-column">
+
+                    <h4>EXPLORE</h4>
+
+                    <a href="index.html">Home</a>
+                    <a href="about.html">Who We Are</a>
+                    <a href="index.html#services">What We Do</a>
+                    <a href="index.html#projects">Our Projects</a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>CONNECT</h4>
+
+                    <a href="index.html#contact">Partnerships</a>
+                    <a href="#partnerships">Investment</a>
+                    <a href="index.html#contact">Collaborations</a>
+
+                </div>
+
+
+                <div class="footer-column">
+
+                    <h4>CONTACT</h4>
+
+                    <a href="mailto:info@krahtozafrica.com">
+                        Email Us
+                    </a>
+
+                    <a href="index.html#contact">
+                        General Enquiries
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <span>
+                © <span id="currentYear"></span>
+                KRAHTOZ AFRICA LIMITED.
+                ALL RIGHTS RESERVED.
+            </span>
+
+            <a href="#">
+                BACK TO TOP ↑
+            </a>
+
+            <span>
+                DESIGNED FOR THE FUTURE.
+            </span>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =================================
+         JAVASCRIPT
+    ================================== -->
+
+    <script src="script.js"></script>
+
+    <script>
+
+    document.addEventListener("DOMContentLoaded", function() {
+
+        // LUCIDE ICONS
+
+        if (window.lucide) {
+            lucide.createIcons();
+        }
+
+
+        // CURRENT YEAR
+
+        const year = document.getElementById("currentYear");
+
+        if (year) {
+            year.textContent = new Date().getFullYear();
+        }
+
+
+        // SCROLL REVEAL ANIMATION
+
+        const revealElements =
+            document.querySelectorAll(".about-reveal");
+
+        if ("IntersectionObserver" in window) {
+
+            const revealObserver = new IntersectionObserver(
+                (entries, observer) => {
+
+                    entries.forEach(entry => {
+
+                        if (entry.isIntersecting) {
+
+                            entry.target.classList.add("show");
+
+                            observer.unobserve(entry.target);
+
+                        }
+
+                    });
+
+                },
+                {
+                    threshold: 0.12
+                }
+            );
+
+            revealElements.forEach(element => {
+                revealObserver.observe(element);
+            });
+
+        } else {
+
+            revealElements.forEach(element => {
+                element.classList.add("show");
+            });
+
+        }
+
+
+        // REVEAL FALLBACK FOR HERO
+
+        setTimeout(() => {
+
+            document.querySelectorAll(
+                ".about-hero .about-reveal"
+            ).forEach(element => {
+
+                element.classList.add("show");
+
+            });
+
+        }, 200);
+
+
+    });
+
+    </script>
+
+</body>
+</html>
